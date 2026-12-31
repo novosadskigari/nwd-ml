@@ -1,0 +1,28 @@
+/* NWD ML Language Switcher & CMS Nav */
+.nwd-ml-flag {
+	display: inline-block;
+	vertical-align: middle;
+	width: 18px;
+	height: 12px;
+	border: 0;
+}
+.nwd-ml-switcher-list {
+	list-style: none;
+	margin: 0;
+	padding: 0;
+	display: flex;
+	gap: 10px;
+	align-items: center;
+}
+.nwd-ml-switcher-item.nwd-ml-active > a {
+	font-weight: 700;
+}
+.nwd-ml-breadcrumbs {
+	font-size: 0.9em;
+	margin-bottom: 12px;
+}
+.nwd-ml-cms-nav ul {
+	list-style: none;
+	padding-left: 14px;
+	margin: 6px 0;
+}
